@@ -1,4 +1,4 @@
-# _Images of all assets in the mod_
+***This page includes images of all the assets in the mod.***
 
 ***
 ## ITEMS
