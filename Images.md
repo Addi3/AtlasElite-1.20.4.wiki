@@ -1,4 +1,4 @@
-# ***Images of all assets in the mod***
+# _Images of all assets in the mod_
 
 ***
 ## ITEMS
