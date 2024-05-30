@@ -1,13 +1,13 @@
-# **HOME**
+# **[HOME](https://github.com/Addi3/AtlasElite-1.20.4/wiki)**
 
 ***
 
-# **MAIN FEATURES**
+# **[MAIN FEATURES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Main-Features)**
 
 ***
 
-# **IMAGES**
+# **[IMAGES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Images)**
 
 ***
 
-# **CHANGELOGS**
+# **[CHANGELOGS](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Updates)**
