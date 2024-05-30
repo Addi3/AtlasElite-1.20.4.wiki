@@ -1,4 +1,4 @@
-***This page includes features in the mod such as; Items, Blocks, Tools, and Cosmetics***
+***This page includes features in the mod such as; Items, Blocks, Tools, and Cosmetics.***
 
 ***
 ## Items:
