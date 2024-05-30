@@ -15,3 +15,33 @@
 * Block of Addium - A `Block of addium` made with `addium ingots`. This block is similar to the block of amethyst in design. Unlike the block of amethyst, the `Block of addium` can be crafted into, `stairs, slabs, doors, walls, and trapdoors` (not yet implimented)
 
 * Raw addium block - The `Raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world (not yet added).
+
+***
+## Tools:
+
+* Addium sword - The `Addium sword` is classed as the next level above diamond but below netherrite and is made the same way as any other sword.
+
+* Addium pickaxe - The `Addium pickaxe` is classed as the next level above diamond but below netherrite and is made the same way as any other pickaxe. 
+
+* Addium axe - The `Addium axe` is classed as the next level above diamond but below netherrite and is made the same way as any other axe.  
+
+* Addium shovel - The `Addium shovel` is classed as the next level above diamond but below netherrite and is made the same way as any other shovel.  
+
+* Addium hoe - The `Addium hoe` is classed as the next level above diamond but below netherrite and is made the same way as any other hoe.
+
+***
+## Cosmetics: 
+
+### Addium Armor:
+
+***
+
+* Addium helmet - The `Addium helmet` is classed as the next level above diamond but below netherrite and is made like any other helmet.
+
+* Addium chestplate - The `Addium chestplate` is classed as the next level above diamond but below netherrite and is made like any other chestplate.   
+
+* Addium leggings - The `Addium leggings` is classed as the next level above diamond but below netherrite and is made like any other leggings.   
+
+* Addium boots - The `Addium boots` is classed as the next level above diamond but below netherrite and is made like any other boots.  
+
+***
