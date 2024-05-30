@@ -1,4 +1,4 @@
-# **A list of all updates to the mod**
+***This page includes a list of all updates to the mod.***
 
 ***
 ### Atlas Elite 0.1-1.20.4
