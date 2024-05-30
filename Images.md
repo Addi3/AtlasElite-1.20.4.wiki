@@ -1,1 +1,0 @@
-# **Images of all assets in this mod**
