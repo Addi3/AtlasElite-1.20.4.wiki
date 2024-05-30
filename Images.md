@@ -1,3 +1,71 @@
 # **Images of all assets in the mod**
 
 ***
+## ITEMS
+* `Addium Ingot`
+
+
+![](https://dub01pap001files.storage.live.com/y4moZrZ458mK2nBEX93PRv9zFTCMmqfneAXER9Y9n0Byxos4LQ-Vi-hJQiDZZhj8Zs8okhfwfNd6xBmfTK5CxtN7junODTQliq3KJG51h00kASBiKWQORKueQQyVvYCSWLr0J9G4mUHbo663D4Dh-RgQN6NF4pXyiBJvVgwJvgWD8TgKxZ1E-sr6caSZK1THvMN?encodeFailures=1&width=368&height=274)
+
+
+* `Raw Addium `
+
+
+![](https://dub01pap001files.storage.live.com/y4mifyQ0VewgLJcLBitF-Y21dWmMLEsok-ztS0D_vzAe9ucBFQmvIqueEcCBmmmn209A5q8Vfe0iZhwt5Jmv1rwnuyfvW5llEIJcrAEqpfX-Oo1iQSNOtP97jwpORTqkf4fbeKWeZ-VfGxOIgH-h1zKSDVCuLsug3zezqD1h0J3fOl5sN5zvYSqksB4rjUHCZcQ?encodeFailures=1&width=368&height=298)
+
+***
+## BLOCKS
+* `Addium Ore`
+
+
+![](https://dub01pap001files.storage.live.com/y4mlLKEiyDZ-aCC4W41pUsoWndB-1Yoc3VsI1YFGHulnHVopFv30UtmfGAsK5mxu0g1XZhST04dq2xFUaYOdARVhkQvUAe8lH-Lz04ZiT9IUxfEbmLeXgh2O2b4lMao3ssP7AUAhEKLX0DCTufL3ekiFElzHzvMjok5xry0clmXeleu3376TJ9aaSlC8m9ZcLTd?encodeFailures=1&width=383&height=400)
+
+
+* `Block Of Addium `
+
+
+![](https://dub01pap001files.storage.live.com/y4maGzo1fw-NnJPYbRJKSlkMBZT3q8gBtvVgbu5uYwysmnD2r9aJIwV8asmyEM-JZphtdXdND-6kUpTZB64oQAGrWuBiw4NsW-MB377_2Z8i2_cDN1wXhb8gHnig-a3Twk8H95YoCQjSv0o8-EfPG7daCfYgeDzngrNDNRletODk238cNhmKuXJIFkxoFhg3Mum?encodeFailures=1&width=383&height=400)
+
+
+* `Block Of Raw Addium  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mFlNXPL7EIe3HtWq9ytjj8qkwACACRN7KvKXldvoaqZ5KyW8FsSYIhxJ7Dx9mcJJlY6pOY9icOSEUrQ-MM-Ws5hxoWDaXF3yY-Lj6ijju0DhU0Ue8I3L4QJ-Q0Sd7yBZwHOiOrFHvveod8MVxXEdk295yHjDqlUIqHjp5UV21cvQQghBMVu7FZ6dlGjBMP6gC?encodeFailures=1&width=383&height=400)
+
+***
+## TOOLS
+* `Addium Sword`
+
+
+![](https://dub01pap001files.storage.live.com/y4muuf36_Z2MQvfVfPNxnXZN-ERk7ZrLWGMz6kdTNagpAtjMxo5PH1hEl0dW--jy9Ix_Zhg2dFyumdc2l3fQq4_v4ISHtLN0M0elr3VnjsBPJuLmmC3Z2ubxW0Ebz2BH3qypMPhPpAkUJ9HupK784f7ayn60hbzm0bchRAir82JY2zm-bzKhWhw1Jmnmy_nZKef?encodeFailures=1&width=369&height=365)
+
+
+* `Addium Pickaxe  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mHJWkflkqXCy_BlR7Wr0_u8SwRwRVZKCW1HBeO8vSYJxyclbqHmFbqK_zY9WUucAqpOkAWezMcJuTIbQE525vHC7zx8YvrnOW6SkPTctFfBNR1XEVboeEBbm5V_H9w61YqGVoN0J_c3XaJH4LqADClaORua87nGKyjVccbyJpaYQagdfH0jFQ_PtFN-ctNs9e?encodeFailures=1&width=299&height=296)
+
+
+* `Addium Axe  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mP20HQdc2iuv9bYvYDe-K4ia55O0HcsFZZ7xydwaC-rele808UvEe3FbYj_BQPmBzeFPHlc0giEiJRf0xqVsKeo2PpFzBLD_aVXueaKQhsNkjNI8d_VDHREjf6TOMetbxvgKKEmfJRWJ2W32dj5y7iX0n3wiRxxamJfzXaVE23ea6sjW0TVut5uIEk5cHquMv?encodeFailures=1&width=321&height=320)
+
+
+* `Addium Shovel  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mGwiC_dKiKG06puD6IbCZolP7f1IXdbvQpK9ebgn3bzIJjdrcL8i-u76JzwdfDROyzdoR8Cad-_BVHeJzYXTjttIXzmIcgsN8yoprkMLKHim4NpIsWrfWK9j3tWqUvcbFrXHbG_i6c3EuRgxgXZa2-mb0FRqmQ3X918cTZOs74jKsow58SFlQx74M0eiGq9Kz?encodeFailures=1&width=323&height=319)
+
+
+* `Addium Hoe  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mT0KQKo6a4lOPkpKDgBrZ8vbfL8y2oesUBiN8U3qdwMsqhB3eczJO5-eh7NoZZlnLwRGSyeRQ8B25PM7-qdf0HcsvchewBNOkwKA0rp_Ru8rWRF5uHoVxOAS7wuoDY8FyrGVouz0s1srOH90xQHRtYoay4iP_Lg8JlBS6w6g6Zdb4hakP2YXlUNu9gzCvejLm?encodeFailures=1&width=324&height=343)
+
+***
+## COSMETICS
+* `Addium Armor`
+
+
+![](https://dub01pap001files.storage.live.com/y4mSTwuI-S0LajkUg9456iuVEFW5XMhICdxiW5qdpukfmcjiC0V1xFv1QKJHwbiiDVzZbMz9zW-hwXDL3U4VjPaSb9CaFoTqnjS_shRStL1QoY9YVKf6ELNI_rdMj4SawKgH6hIYtTn9V-IGHsO9LDDyu2M0SPCzyhRMKvzHE7ikPX8yiyC4DtS1pU15mvaHAFT?encodeFailures=1&width=296&height=589)
