@@ -1,17 +1,17 @@
-# **[HOME](https://github.com/Addi3/AtlasElite-1.20.4/wiki)**
+* # **[HOME](https://github.com/Addi3/AtlasElite-1.20.4/wiki)**
 
 ***
 
-# **[MAIN FEATURES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Main-Features)**
+* # **[MAIN FEATURES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Main-Features)**
 
 ***
 
-# **[IMAGES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Images)**
+* # **[IMAGES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Images)**
 
 ***
 
-# **[CHANGELOGS](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Updates)**
+* # **[CHANGELOGS](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Updates)**
 
 ***
 
-# **[TODO LIST](https://github.com/Addi3/AtlasElite-1.20.4/wiki/ToDos)**
+* # **[TODO LIST](https://github.com/Addi3/AtlasElite-1.20.4/wiki/ToDos)**
