@@ -8,6 +8,11 @@
 
 ![](https://dub01pap001files.storage.live.com/y4mZrxueQxt06PNfccCSL1H38HWxa8nJavruFvg9ookHQ3RQSRWLu7zvMjh-GxJ_uPyuS1KUHFRvcP_Mouu4qQq4v1bHeKfTo2cc8KUyu4n2ZkcvYZ2vjDYTdLHNGtdkbiALYtxRoYEMDC-koi9LkURrd9YaLrNNwV5GgHkqjmEr5g6xFMXvNbk7OLefBpikPe4RsLcmpcXnmnykNL_mP2zwSV6MHkh8g3DVKQSbr3oREM?encodeFailures=1&width=352&height=144)
 
+* `Addium Silk`
+
+
+![](https://dub01pap001files.storage.live.com/y4mcVNGtYKis687epVGEp0AMzu7AnQiWSBR-BQL9227dUjBIr-0JSFnRwXuA1re9aEAPwpzra5Nd1Lwrvqo4X0a8kzekRcqTE9qaJMkK-R0jscbZUWGVY1S2hHe5cvkkG8JgAnpiyf0yR8TGzvygP4YhVR1iFB7AWejNC14i3rqAWo3dYx0YrreAdktUzOiVYvatw2lTjBHUyMfpYCwEXA30uHgwBkPnoV9Oo8SJ2p4Gck?encodeFailures=1&width=352&height=144)
+
 ***
 ## Blocks:
 
@@ -20,6 +25,22 @@
 
 
 ![](https://dub01pap001files.storage.live.com/y4myCjd7XZCnsrpiyFLtqOn9pu7Io-hRUdAGCTCWvgAO1Y1w-R6VxewxOQ9xZZZFV4EiUzBAAOru1Wn7jqz5qHTOtadfq4NlGlTnOs-qXeyO4sAbaxZVraHoDsUNWgJBHrIrE1G4GN55KF7NluBInQvfvfdyNSGlkruyKu76Icy0JVxrbsbRgdeHcFomT0GbPBJS3UuLrI_OSZLs7xyPEmR16JZTIEw9UQsnIq_MWF8EiY?encodeFailures=1&width=352&height=144)
+
+* `Addium Stairs`
+
+
+![](https://dub01pap001files.storage.live.com/y4m8FdKCUDkCYvKmaNEvXLfS-87BhtrfEatd0aIBOWSM7L_66itTUCJ-t69wvGqZcrdDnVGncdGiFqj5yL5ywz6bHHwfIyLQUwwl6n10bOAZhzmVXsCEH5JhAquzD4tNMvKCBgbbkU9cv9E9BoHNi8KNMazTJt2G2xI-HbDLeqx8285WwraZTqImfKbhxLPvwqgiyJreCRCmfyfAlfqPo66ja_UMPN_vKBQiyO9dt-kuyw?encodeFailures=1&width=352&height=144)
+
+* `Addium Slab`
+
+
+![](https://dub01pap001files.storage.live.com/y4mDQ5_vmWKsFWVvLzc7qKtEcLyUEsPqQ7gJJNYJTGgvV9LGjtMOyGNJBQElyUYcIo_7zYPM2PuVgZOXs7EA2ytRHpGOXRvJ-yuWb-I2DqbVmFF168jyodtU7ZI9VXcnA7KF6J_iGbRfGo01wel5k6Fq5Q-0q2BMrbVdigROZLlR--BfG8RMqVFtzwtU704kwQOa7ffw6DKKOv33CYN7THkQrMIXRdoL2RwtrLkBPSQqJM?encodeFailures=1&width=352&height=144)
+
+* `Addium Wall`
+
+
+![](https://dub01pap001files.storage.live.com/y4mfbs6y9ChZtMgDvvMD69G_EPZGF-YFIBcuj3KoOKdFpKbHQZVABKKdLiososrAvBkeg7m1qO3XTkzqC-GdDFfX6Di7pZ4BQ8mFMV0kNOqYWwbvbrLshMJMPI1kDETG2uWht5TVzlezJ8JfhqMMdpBdxqW0GfQhwjrJK5lXXhVGLBnVpGBto4-ISu4JcOaV-xv28fG1e_QaCcW5p5IJ6nBPzO0eE9pk2NieB-QrFwU7Qg?encodeFailures=1&width=352&height=144)
+
 
 ***
 ## Weapons:
