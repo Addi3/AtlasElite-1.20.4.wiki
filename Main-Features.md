@@ -16,7 +16,7 @@
 
 * Block Of Addium - A `Block of addium` made with `addium ingots`. This block is similar to the block of amethyst in design. Unlike the block of amethyst, the `Block of addium` can be crafted into, `stairs, slabs, doors, walls, and trapdoors` (not yet implemented)
 
-* Raw Addium block - The `Raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world between `Y=0` and `Y=64`.
+* Raw Addium Block - The `Raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world between `Y=0` and `Y=64`.
 
 ***
 ## Tools:
