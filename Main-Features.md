@@ -7,7 +7,7 @@
 
 * Raw Addium - `Raw addium` is what you get when mining the _addium ore_ block. It can be crafted into the `raw addium block`.
 
-* Addium Silk - `Addium silk` can be used to make all cosmetic items in the mod, apart from `Addium armor`
+* Addium Silk - `Addium silk` can be used to make all cosmetic items in the mod, apart from `Addium armor`.
 
 ***
 ## Blocks:
