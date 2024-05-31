@@ -1,11 +1,15 @@
 # **RECIPES**
 
 ***
+## Items:
 
 * `Addium Ingot`
 
 
 ![](https://dub01pap001files.storage.live.com/y4mZrxueQxt06PNfccCSL1H38HWxa8nJavruFvg9ookHQ3RQSRWLu7zvMjh-GxJ_uPyuS1KUHFRvcP_Mouu4qQq4v1bHeKfTo2cc8KUyu4n2ZkcvYZ2vjDYTdLHNGtdkbiALYtxRoYEMDC-koi9LkURrd9YaLrNNwV5GgHkqjmEr5g6xFMXvNbk7OLefBpikPe4RsLcmpcXnmnykNL_mP2zwSV6MHkh8g3DVKQSbr3oREM?encodeFailures=1&width=352&height=144)
+
+***
+## Blocks:
 
 * `Block Of Addium`
 
@@ -16,6 +20,9 @@
 
 
 ![](https://dub01pap001files.storage.live.com/y4myCjd7XZCnsrpiyFLtqOn9pu7Io-hRUdAGCTCWvgAO1Y1w-R6VxewxOQ9xZZZFV4EiUzBAAOru1Wn7jqz5qHTOtadfq4NlGlTnOs-qXeyO4sAbaxZVraHoDsUNWgJBHrIrE1G4GN55KF7NluBInQvfvfdyNSGlkruyKu76Icy0JVxrbsbRgdeHcFomT0GbPBJS3UuLrI_OSZLs7xyPEmR16JZTIEw9UQsnIq_MWF8EiY?encodeFailures=1&width=352&height=144)
+
+***
+## Weapons:
 
 * `Addium Sword`
 
@@ -41,6 +48,9 @@
 
 
 ![](https://dub01pap001files.storage.live.com/y4mPDAIPxKKCIjQewvb64TFvAsoyLYOfzL1ySvQEwxai-VC_96hiYozF0wEVcMzv-_3lYSL4uwjaGAlRCiU-EvgzaSbm3FP5k0o3uAicifLEbvfxxv5ZzLEf2KQm-buGVO8AUvEywTgiOIi9xQX6gPuUJc6PiVb5hVg5bXgyulH9ebYCm416Xmj_X2saacb4T3rg0JOP7oMUMpfOTg2UQc7K-drVm6rgMba--ms8SSOg8o?encodeFailures=1&width=352&height=144)
+
+***
+## Armor:
 
 * `Addium Helmet`
 
