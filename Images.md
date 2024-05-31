@@ -13,6 +13,12 @@
 
 ![](https://dub01pap001files.storage.live.com/y4mifyQ0VewgLJcLBitF-Y21dWmMLEsok-ztS0D_vzAe9ucBFQmvIqueEcCBmmmn209A5q8Vfe0iZhwt5Jmv1rwnuyfvW5llEIJcrAEqpfX-Oo1iQSNOtP97jwpORTqkf4fbeKWeZ-VfGxOIgH-h1zKSDVCuLsug3zezqD1h0J3fOl5sN5zvYSqksB4rjUHCZcQ?encodeFailures=1&width=368&height=298)
 
+
+* `Addium Silk `
+
+
+![](https://dub01pap001files.storage.live.com/y4mtWZpcJjEFCSsRia3YGBvJ24MunDCdDP_VklvYKumiaKqAWAhKycfAtokqvV-zr-1LTfXmruNh7xR2RtTimX5w3_k-JWZCy3cnsUV49hilxTX7b1MWNtU7IqsKYTMg6yRdRJqtRZ2R8ioDH_w7ismZFmmMrnN0KPhI0HJuJdyibrsi3uTEEfxOcZr3ae-lvXe4LIGqwKFdeqsw_Zqsx-JJt3hQwaiYo70ycjgr53qH9I?encodeFailures=1&width=445&height=481)
+
 ***
 ## BLOCKS
 * `Addium Ore`
