@@ -10,3 +10,5 @@
 [Modrinth](LINK HERE)
 * Added ore generation for; Addium ore, Raw addium
 * Changed leggings texture for Addium armor
+* Added addium silk
+* Added; stairs, slab, and wall addium block variants
