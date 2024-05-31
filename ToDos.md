@@ -5,3 +5,4 @@
 * Add addium plated iron block; like iron, has door, wall, stairs, slabs, trapdoor variants, made by putting iron block and addium ingot into smithing table.
 * Add block of weak addium (purpose yet unknown)
 * Add the #atlaselite tag to blocks/items etc
+* do /mhtrack in discord server to track mod updates on modrinth
