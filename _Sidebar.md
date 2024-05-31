@@ -19,7 +19,3 @@
 ***
 
 * # **[RECIPES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Recipes)**
-
-***
-
-* # **[ASSET ID'S](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Asset-Id's)**
