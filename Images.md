@@ -7,6 +7,11 @@
 
 ![](https://dub01pap001files.storage.live.com/y4moZrZ458mK2nBEX93PRv9zFTCMmqfneAXER9Y9n0Byxos4LQ-Vi-hJQiDZZhj8Zs8okhfwfNd6xBmfTK5CxtN7junODTQliq3KJG51h00kASBiKWQORKueQQyVvYCSWLr0J9G4mUHbo663D4Dh-RgQN6NF4pXyiBJvVgwJvgWD8TgKxZ1E-sr6caSZK1THvMN?encodeFailures=1&width=368&height=274)
 
+* `Shattered Addium Ingot`
+
+
+![](https://dub01pap001files.storage.live.com/y4mU38bWzqng0GAIMEtbzN6LR3Q6qAOtxuTjN_TEruUlhrkTLiNBhLJMTDySjCtOT8Nwnli_P4dgmCA5dpkIB91xKlotXrlkza7qnW8yW2HLxtpmSzvWTTwg9mqG6lnkbN0KYypFTclsZ_N6CkLlKy2yF_IFaJ5rZVET7hKWJ9vWJuUX9pSlI4GMpOeMgobBZPF9aDlgBShSvEY76UhudRwviOnw3D5iEYFp9N10N3qk-c?encodeFailures=1&width=401&height=300)
+
 
 * `Raw Addium `
 
@@ -31,6 +36,12 @@
 
 
 ![](https://dub01pap001files.storage.live.com/y4maGzo1fw-NnJPYbRJKSlkMBZT3q8gBtvVgbu5uYwysmnD2r9aJIwV8asmyEM-JZphtdXdND-6kUpTZB64oQAGrWuBiw4NsW-MB377_2Z8i2_cDN1wXhb8gHnig-a3Twk8H95YoCQjSv0o8-EfPG7daCfYgeDzngrNDNRletODk238cNhmKuXJIFkxoFhg3Mum?encodeFailures=1&width=383&height=400)
+
+
+* `Block Of Weak Addium `
+
+
+![](https://dub01pap001files.storage.live.com/y4mEy4m1UCxa_JlVAy65c4lX5pU1BBk83nJ0_xcOBtaC55rqQ89LoFWN7hTSEPOgNlbbsTeAzcsL2i-fbFHwKk5k1MrkmyMyXFGxEK4mZxH0ZoqQi8zqLJ3FvUFmHZLCDUvL9Zgv-RDAhIywDEk56wWDkj0dx51qjMRDcKVLgq2E0hYTqPON5J3PClF9mgDxKSFFRQsleYK_nin_TfSFfdVO1wqhya9KKUE9CXZNLd3RZw?encodeFailures=1&width=386&height=413)
 
 
 * `Block Of Raw Addium  `
@@ -58,6 +69,27 @@
 
 
 ![](https://dub01pap001files.storage.live.com/y4mz831ZgkGcHFxayUS82TEdvLiEtiO2BNhO0QlvTwTwsPJ2lIimme-1tmb7mP0Ca-RpY5lRt3g0-sE4d5mG5tXK2HE_hmi2w0V81BXemUldKWBOPB6LL7NAqQ-St_qz0iZMr7GwHI_G2i9VCBDe79tIRUJZm4_LGik6_kv45SbDMckKeiluCBB8jnBKU0cS1FZKjbO6Fv-IPnzocb2w4p4gjy9Li20UUwlju4anx3Vf0A?encodeFailures=1&width=254&height=354)
+
+
+
+* `Weak Addium Stairs  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mgWonZqWCmP2UH94yYWADcnjfjYrh_mzTBk6NUnCQXThRzUzBx9RiYjfi-MqyIKCJtPOX_Fum9oWSOFNTnrwvbADCWYnGw06gtJpUc4ILuZlGaQYuPo5edDaz-GUIDXaobXXFfqfWFvTsgR28G1JlabQhDzM1vtBX-q24vz4FqQNzeizpfomrHjGxdt4U-pT_mlBwuuwglWDgNg38ndeDX-pJ2SqObgBCmdJGBaeGQBE?encodeFailures=1&width=377&height=411)
+
+
+
+* `Weak Addium Slab  `
+
+
+![](https://dub01pap001files.storage.live.com/y4mhtmp_FnEeIAcX2rmGsfTjhZcKjpVOrkV2WyttlIvQp6JKGR4uAZcoEhAQ_sB-L0yXg33t8PLpIc13Y_0CMxkbxXL9Xdpxv14BrOpsPfK4ZiiqmlNWBUzaQeOiBJN0hyDea-KEUHafl_htoPZnW4Z_2apcxhKu_UYbwPTY8Ok8IKK3P4RsTmS3joQYhkCDUSFWsBwzlEhdYWUdJtnYR7poTeo6S8vSRZjwZPm2umleIw?encodeFailures=1&width=368&height=304)
+
+
+
+* `Weak Addium Wall  `
+
+
+![](https://dub01pap001files.storage.live.com/y4m2O_zM-I7Z3ljjjoL4VUq1ZHlsX8pKlVMqsgu58yeWsAuHypi9uSySe8hFmEiHpYmjpfAnAgF09DwyiRJSM-wKuPxqp7y8Psl-2FvzSisx6Icoc-uCVLl2OwOxNRsXu8pb8mx996MwoLJmsO1L131jBzG9zFP46Voymc2Uax6qR3LL12GuYqg-3dt7UcAY5DcOXXoBxJl9nYoZd_7IxOKEjC4SCRz-H6zfJn6HUiPglw?encodeFailures=1&width=328&height=435)
 
 ***
 
