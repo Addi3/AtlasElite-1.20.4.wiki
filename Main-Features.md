@@ -5,11 +5,11 @@
 
 * Addium Ingot - The `addium ingot` is used to make basically everything in this mod. It is made by smelting `raw addium` in a Furnace or Blast Furnace.
 
-* Raw Addium - `raw addium` is what you get when mining the _addium ore_ block. It can be crafted into the `raw addium block`.
+* Raw Addium - `Raw addium` is what you get when mining the _addium ore_ block. It can be crafted into the `raw addium block`.
 
-* Addium Silk - `addium silk` can be used to make all cosmetic items in the mod, apart from `addium armor`.
+* Addium Silk - `Addium silk` can be used to make all cosmetic items in the mod, apart from `addium armor`.
 
-* Shattered Addium Ingot - This item is simular to the `addium ingot` as in it makes its own blocks.
+* Shattered Addium ingot - The `shattered addium ingot` is simular to the `addium ingot` as in it makes its own blocks.
 
 ***
 ## Blocks:
