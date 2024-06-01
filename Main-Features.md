@@ -16,7 +16,7 @@
 
 * Addium Ore - `addium ore` is found between `Y=0` and `Y=64`. It can only be mined with a pickaxe class of iron or higher, and can be smelted in a Furnace or a Blast Furnace to make `raw addium`.
 
-* Block Of Addium - A `block of addium` made with `addium ingots`. This block is similar to the block of amethyst in design. Unlike the block of amethyst, the `block of addium` can be crafted into, `stairs, slab, and wall `variants.
+* Block Of Addium - A `block of addium` made with `addium ingots`. This block is similar to the block of amethyst in design. Unlike the block of amethyst, the `block of addium` can be crafted into, `stairs, slab, and wall`variants.
 
 * Raw Addium Block - The `raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world between `Y=0` and `Y=64`.
 
