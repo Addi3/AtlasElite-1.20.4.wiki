@@ -9,7 +9,7 @@
 
 * Addium Silk - `addium silk` can be used to make all cosmetic items in the mod, apart from `addium armor`.
 
-* Shattered Addium Ingot - This item is simular to the `addium ingot` in the aspect of having its own `block, stairs, slab, and wall` variants.
+* Shattered Addium Ingot - This item is simular to the `addium ingot` as in it makes its own blocks.
 
 ***
 ## Blocks:
@@ -20,7 +20,7 @@
 
 * Raw Addium Block - The `raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world between `Y=0` and `Y=64`.
 
-* Block Of Weak Addium - The `block of weak addium` made with `shattered addium ingots`. This block is similar to the budding amethyst in design. But this block is uniquely different because if you stand on this block for too long it will break (not yet implimented).
+* Block Of Weak Addium - The `block of weak addium` made with `shattered addium ingots`. This block also has its own `block, stairs, slab, and wall` variants. This block is similar to the budding amethyst in design. But this block is uniquely different because if you stand on this block for too long it will break (not yet implimented).
 
 ***
 ## Tools:
