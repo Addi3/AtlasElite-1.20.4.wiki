@@ -20,7 +20,7 @@
 
 * Raw Addium Block - The `raw addium block` is nothing fancy and is just like any other raw block; its crafted the same and also has a chance to be found in the world between `Y=0` and `Y=64`.
 
-* Block Of Weak Addium - The `block of weak addium` made with `shattered addium ingots`. This block also has its own `block, stairs, slab, and wall` variants. This block is similar to the budding amethyst in design. But this block is uniquely different because if you stand on this block for too long it will break (not yet implimented).
+* Block Of Weak Addium - The `block of weak addium` is made with `shattered addium ingots`. This block also has its own `block, stairs, slab, and wall` variants. This block is similar to the budding amethyst in design. But this block is uniquely different because if you stand on this block for too long it will break (not yet implimented).
 
 ***
 ## Tools:
