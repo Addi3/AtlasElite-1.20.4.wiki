@@ -5,4 +5,3 @@
 * Do /mhtrack in discord server to track mod updates on modrinth
 * Add cool mobs; ferret
 * Add cool items; 
-* Add stonecutter recipes for all addium and weak addium blocks
