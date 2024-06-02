@@ -2,7 +2,7 @@
 
 
 Extra information: 
-* All stonecutter recipes can be reversed say `Addium Block` > `Addium Stairs` that can be reversed `Addium Stairs` > `Addium Block`.Appart from the `Shattered Addium Ingots`!
+* All stonecutter recipes can be reversed say `Addium Block` > `Addium Stairs` that can be reversed `Addium Stairs` > `Addium Block`. Appart from the `Shattered Addium Ingots`!
 
 ![](https://dub01pap001files.storage.live.com/y4m5_OKJ84-_0rJpvGNU_A59x6Wqqy7NZoN-c5ZuMA1Tr-F6Ax7AkJhnZwzmmQchVeaL_LqZ200UFsT-VcuKVfXVqwmVBlKlKUhw5JCz1BGlj9lHhPJNZcBsnAG0VVq62jToZ_WTnV8OVrKSGozt21CpYK-p2EozzhO9iVC3_CI7KigEeJ-klzuM6tWfPPrKFc6lYrfo5BMNul0Hc05-is2NeovKFyZSrJpGWNR4aO3Ylc?encodeFailures=1&width=352&height=144)
 
