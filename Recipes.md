@@ -1,5 +1,9 @@
 # **RECIPES**
 
+
+Extra information: 
+* All stonecutter recipes can be reversed say `Addium Block` > `Addium Stairs` that can be reversed `Addium Stairs` > `Addium Block`
+
 ***
 ## Items:
 
