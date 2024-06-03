@@ -5,3 +5,4 @@
 * Do /mhtrack in discord server to track mod updates on modrinth
 * Add cool mobs; ferret
 * Add cool items; 
+* Make addium glass so you can see through water?
