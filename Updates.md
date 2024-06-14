@@ -6,8 +6,8 @@
 * Added BLOCKS: Addium ore, Raw addium block, Block of addium
 * Added ITEMS: Raw addium, Addium ingot, Addium tools, Addium armor
 
-### Atlas Elite 0.2-1.20.4 WIP
-[Modrinth](LINK HERE)
+### Atlas Elite 0.2-1.20.4
+[Modrinth](https://modrinth.com/mod/atlas-elite/version/NQdUusHN)
 * Added ore generation for; addium ore, Raw addium
 * Changed leggings texture for addium armor
 * Added addium silk
