@@ -15,3 +15,4 @@
 * Added shattered addium ingots
 * Added weak addium; block, wall, stairs, slab
 * Added addium stained glass
+* Added plated addium
