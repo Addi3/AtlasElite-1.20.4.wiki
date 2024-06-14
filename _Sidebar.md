@@ -6,10 +6,6 @@
 
 ***
 
-* # **[IMAGES](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Images)**
-
-***
-
 * # **[CHANGELOGS](https://github.com/Addi3/AtlasElite-1.20.4/wiki/Updates)**
 
 ***
