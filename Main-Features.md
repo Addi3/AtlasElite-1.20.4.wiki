@@ -11,6 +11,8 @@
 
 * Shattered Addium ingot - The `shattered addium ingot` is simular to the `addium ingot` as in it makes its own blocks.
 
+* Plated Addium - Just a cool metal like block :)
+
 ***
 ## Blocks:
 
