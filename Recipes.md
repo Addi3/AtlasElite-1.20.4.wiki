@@ -4,7 +4,8 @@
 Extra information: 
 * All stonecutter recipes can be reversed say `Addium Block` > `Addium Stairs` that can be reversed `Addium Stairs` > `Addium Block`. Appart from the `Shattered Addium Ingots`!
 
-![](https://dub01pap001files.storage.live.com/y4m3TzKU2MrJmox4q6nlBU5Pqp3l87IAlS7K-jD5FaoNYHACnjSAlT83zltppu5cF1dsyrzfDAsCWjq_ZBOYLaXr4_6FcW-KZlbgbTZ-XXdPHYO6CWjgmT4vMs_gswNeENIJPRIVyDngHc21eDvMezJyz7fTbihhlCCWMN5LrUAjUN-J6VmCsCvBEGuBC_6naEut1_LkJN5ri2cPSrK3mkjkdT1TKfhINct8_6l__HgF7w?encodeFailures=1&width=352&height=144)
+![2024-06-02_16 55 37 (1)](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/47039431-73a8-4db1-84a6-2db041d67537)
+
 
 
 ***
@@ -13,17 +14,21 @@ Extra information:
 * `Addium Ingot`
 
 
-![](https://dub01pap001files.storage.live.com/y4mE9MLVhaBDKnhJ_eho6UhhlU7mRZeclOg4ikL2Y9azcCZDcvtQ6OL1X3rx395VsqTivTVU_3rGsHsfpj2RWUy6gylPc6cbeiqsi129Q-ct9HGlHjtL_cxKwyHWaG-K7t2PbrY5GAW8E1md8FzVHiYpkAOZE9Jimj7nHiJGJkBI8STIl63TDxst5q-tFog8qPBlK7kQe95szG09olVYwLcyn16VFBLHJazOZjn0-DTDiM?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 15 17](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/31eefc08-ab9d-4565-8b48-e1c7562aba85)
+
 
 * `Addium Silk`
 
 
-![](https://dub01pap001files.storage.live.com/y4mubrEdsRu4OQkHKdF72vQUDty9nwqXFaxuUNV9CJ29LxV5WnmOYvpVbNiNpeg3GSdbYDYOwTJ3QCk_gfJZV_cSXA7RhfUmgJWxK2vInw92gAMpWSmn9ODaeZKKAVBbDRzgTgvaxu9slhZ-shy7feUtrZZOzYAwJmMdccyigUn86fF58g00x38GlFVjJcQTgoREViNVER96fe06eUXwziAbOMr_V-OTqY0z0ofNpKlsvs?encodeFailures=1&width=352&height=144)
+![2024-05-31_15 56 21](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/16bbc40b-6449-4d6d-adea-366c94ac9c37)
+
+
 
 * `Shattered Addium Ingot`
 
 
-![](https://dub01pap001files.storage.live.com/y4mRKeqwD3rITFj_pnNoBypXnS3r5T2uXvBiZW8ogCyHTSZFYx9ylxOcdXRrmrdZpB0lyW-4A5TZH3_VpLyYoe2FpAM7pyNyDGWiALNZWnw2Pq_J7Gfd90rueYVi5R8TaA6FT-oDJGvDsk5SD8cemAqyFsC6XHYA2UGFL1lv7MsPeLJCheS9-ncvW90MIDPoM40bTGRZbQ7qIIre-OCUqvTJRjsy0kvg4RrUZ3eqbv9JLk?encodeFailures=1&width=352&height=144)
+![2024-06-02_00 22 35](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/5e95c2b9-4865-41e4-975d-eb170534614c)
+
 
 
 ***
@@ -32,52 +37,74 @@ Extra information:
 * `Raw Addium Block`
 
 
-![](https://dub01pap001files.storage.live.com/y4mtvj2K5JoPuKPE9L1l_wOeG9Rh8OgxK1sc1Ap1Tu0hu7HErne_1yRiWQ8XqnNMVy9rwkJBv4YRRu5ZKqh7W_E4T1_WT7M3ySSC0tPLNG2qEo-olg6RvzcE8ESI3irtNpYpdfA9tV4E1jqAdcaoTUOhx2UL6cE_QAvq1eqPIE9IvuiZEi82KbNFZWtL16APjTXJ-sifPesgP-sZUHGCSQd-9ALx8CEAwbqEIIwJqTZg7E?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 05](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/2eb32164-dd4e-4298-8f94-72c5517fc961)
+
+
 
 * `Block Of Addium`
 
 
-![](https://dub01pap001files.storage.live.com/y4mBsd9BCtsBtjMhHw0oZ2lZuGddHI4UIsqj3lIyOXQIu0jXrUMxoIFUVOOewHZgfksyQGTzSMkapUevxdsak70zB2QbOsUzraURWniweyDr2045Q5I7I9oei6Yo1FuCoHfWB5QU7rYMmxD7jpOLo8TW4ARx72utLNk_DdIClKSMe0znfSrx7O1dPCIrV3jA-Z8ALdXPs9Y9IYIZGjh_eMn8STq2P_ASXN-_KuUQ9_RONw?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 13 26](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/8e9b0e8a-fdbe-4328-bc66-b27e4139bc2f)
+
+
+
 
 * `Addium Stairs`
 
 
-![](https://dub01pap001files.storage.live.com/y4m_diGYc_mmc56Cd-n-EFophh-5SIprJ7IHZ6xIYfWBwYbdSxJev0N81ZrMYJCC99TEN3oHpzOLzOxG3IKDFbV4qf-jFRf5tohhMvUZ6Qv3tI-adtxLUE9wO4YPAMq7G1foLLI5qr9E4S0MXylAuTaFLdnJ9M1Hpt-EmYaz6ho4x60WJSqzxdhKzSbrL0OHjUQjMOQ5ed-unupoWv4Wh2UqZSY2fkQ6jVEA9LNk4ngO48?encodeFailures=1&width=352&height=144)
+![2024-05-31_15 56 45](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/9cc6deae-12f6-4cfe-b607-16b716735e68)
+
+
 
 * `Addium Slab`
 
 
-![](https://dub01pap001files.storage.live.com/y4mLUgntn5FIfKYm6jRu5VdF0c3Lmo1An3BTFhd2aMFjdUvlPcnu1MpByg3_sTp-vvU3gDv4fzUHDFO4yJBet83RQe0U7XKZs0tBIStJx6kw33inXUeOV3Gr9uax_W-1phoOPgp26QxXvaBgXT6tu3r1TXR8xb1RZIAxKmvZZdXywyjyDeJ8XXXnsDD_6MjjZtaHD94L9M61ikumJLuJmfOu6oJvDqmI77VspntFz_eHb8?encodeFailures=1&width=352&height=144)
+![2024-05-31_15 56 28](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/7fe818a4-6f17-4fc8-b22c-970c86383ab2)
+
+
+
+
 
 * `Addium Wall`
 
 
-![](https://dub01pap001files.storage.live.com/y4m26FGO2QhcgyKnQKdvegD8fc3E_vSlMu6DOIaZHANCVO7DUboQ0KIQha8eg45m5LNBceLPb6Fqa7wfEV5Vklp8BLwOKfW9XgidXgh3hihxxS5c6QmN_ovBb54bIlqK9s8LTs9Ayy2XQYEQfNYdRDoHRoZ89A4CJWuhuYRZP4WHsphoHTO_6mqVEvgedqvqTXctRIkyoAt8IxHaqw1qzrZBW6FSjoPfcRMK318mMlP9gc?encodeFailures=1&width=352&height=144)
+![2024-05-31_15 56 26](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/5d333143-cf55-42b0-ac35-3239f3ef1f76)
+
 
 * `Block Of Weak Addium`
 
 
-![](https://dub01pap001files.storage.live.com/y4mXlodVSCXWIkamFv4klHvI0OZ-yfRhqf4mEosGm5kNtEi4ViwOoJib2p0QLCsStJf4K94v5dp51z8AYpJPt0WRnLwzCP7FQgtwPRZr6EtUC5DGaTDDwP25EWOX3521uCRfwZjWT1LYkPGsgnMQXsIReJBESjcJHXdTkBb3hLAmHAIaLLaxkRghlAjq9VFl7m43jL5o4BO5s5VXhgMWQNKhkVl1tb4JAjCUN2nkEhGOtI?encodeFailures=1&width=352&height=144)
+![2024-06-02_00 22 46](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/35fc6248-ff8a-4d91-859e-37ca84799684)
+
+
 
 * `Weak Addium Stairs`
 
 
-![](https://dub01pap001files.storage.live.com/y4mpLr2qEw3Klj9F7kwNhgsn5Fjis14n9fsn8HVnGo4O9R44-Gye1kQbLqKggQICYwYRMUStPcE5RdHNgqEzestXK_Bw9gAiqdlhv_QdSViPcCuI1hju7PHXFh08tYrUpYhTrCGzlEdgioHH4UYQF1yHqEeUolmsZdOwdSUF7DD9Y2bzsx6IFtMAXJqj4TqqqiZttVVLD6ze-w_-tuP9P5-oBvgsMp0IUuWhWn0qo_cw8E?encodeFailures=1&width=352&height=144)
+![2024-06-02_00 22 58](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/455b1501-f1e3-4ffe-82f2-4933f531164b)
+
+
 
 * `Weak Addium Slab`
 
 
-![](https://dub01pap001files.storage.live.com/y4mZTT1oIK9Y0hY1zHoA19PcSQpA8tN4r7i5Q48db7RY20hWLAIoD9Jq_22LcSg-IejoAvqZjm99ksQoXKH1WNY65_tNM27xFkWCdDwQFjXQQqDk5yUy45181Wr1J86vYogezCGOmDvu-MigjX1O_G0l9gg5P7WwxrFF91HWXax8q8TZiSL6LJe0IGV4tASbpvA0ABgMGvHMTWVSdC6lNCaj9uuagkSpYTwrbCOMgjl9LE?encodeFailures=1&width=352&height=144)
+![2024-06-02_00 22 54](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/b8330eb8-9cdb-4afc-b367-702a4ac23041)
+
+
 
 * `Weak Addium Wall`
 
 
-![](https://dub01pap001files.storage.live.com/y4mdlVGnj4ZasdiWu7qjSHi854n9zzKYv5iwH2c2VLitSU79LxPTVBlyY2g9c3zeGQrjV4yUwFojmUEch0Xn5HztPsaT4I_W44kgq9vAK_TrGYLG63o5zEkMGwXrzPm0hQcngfdqXfnIkaNJYNoVitOlTHYMHEOGbN8pIF4E-PJvzRSDHl4S4hU9t-VaD3lIUlcdLmj3_l6VXIZhg1Oo-XkgUFZlzlYTOWWHSDkO6hZkMA?encodeFailures=1&width=352&height=144)
+![2024-06-02_00 22 51](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/0ff63e3a-cec7-4e36-a5a6-08a4ae48d52a)
+
+
 
 * `Addium Stained Glass`
 
 
-![](https://dub01pap001files.storage.live.com/y4m2Snp_cEuAmUVbtWQpmj5dYtbgGS9ziLAVxidCzkBG_mZOCayED7D2J25Ir6CD6b6FllM8VaGl_9iCbqZ_aJ8uIW4Gvz8dxFVzHPoxK0uQUhvrT6gFYQpJG6MUZ6AeASvg5PDPbOnLpNbchHXUJSLkrv-HB5K1QTfHMCVMiiVABmL2-KP7Ve-ErGeUuOTFFaSG_SpBjm0RI8GXQBPXPAWcMPLU6SGb5RbO7UHvLHU_Ds?encodeFailures=1&width=352&height=144)
+![2024-06-02_16 55 37](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/85f32106-549f-4e9b-acc6-8bc9380c5f19)
+
+
 
 
 ***
@@ -86,27 +113,30 @@ Extra information:
 * `Addium Sword`
 
 
-![](https://dub01pap001files.storage.live.com/y4md7QcuyOJkTwaJfjVvUSXdXh3uPfLtu5cXVQoIrBqPsygXpjREoHngka0oN9m7q6ZmceOoumJyZBLmwuBxxri7O_8YicPoOdM46sDAnLeweHP7XO-4RnI7ynFBMNJE9Ol3Vo3MLFJL4jSRktg3jGdsUHYmShx9JxkZr9yZFqbNsBxw4Ao56iBXpdXukH_1w415wLwmN98vwoyimHin9UNLvu6l7sACjcTWkLlvt05QlI?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 30](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/054f43e3-ef6f-44ba-a9cd-a8e05315b1b3)
+
 
 * `Addium Pickaxe`
 
+![2024-05-31_12 14 26](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/8c17f22f-3696-4d9e-aaa2-835c3c12c8e5)
 
-![](https://dub01pap001files.storage.live.com/y4mUwm0S4MyeAg7Ts81vILIJgKCBMpve9w8xRTCvWgDjNJA_9_3xuWhsDQYXUqEruTAtzXiCnpqNCoBnEFCoUE0NRfCD2WlGCW2beM406Cm_dMWPT-K-htrUCF_LE7ggheQlvmFHrC9tNLKORMkg7qG_47CB2RRs6I2csICV47ApHhA4G27ucrlT6uLIM5uZsOb7qNCBYCYFGnNEqq8Y29L4aayQqbd_ioAwzMq7sCrc2Y?encodeFailures=1&width=352&height=144)
 
 * `Addium Axe`
 
 
-![](https://dub01pap001files.storage.live.com/y4mgi1G-7Q61hZFr1mxg2gEj46PtPT4abbdRchdNiTLQxUzfVt2t9icTHkGHczpL6CVkB-mN0N08uitZvse_63TFokgcio9yvC8eKmled4d9dzOPUtI5IG0bMkRhQo7XCo_qYksmgxLwHOP8e33w5PwrB0yKc3WWQODjndjAeT4Q7ANL9CfRGvz2nRX3YEcFljS6widjAbIyoIZxIOK7XfZ_RP0w2DmPo_qUGSMgEznNLQ?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 40](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/28dfa933-ba38-44da-bedf-b92d8020fd6c)
+
 
 * `Addium Shovel`
 
+![2024-05-31_12 14 34](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/b04ed964-f756-4c26-a73e-f78728522a11)
 
-![](https://dub01pap001files.storage.live.com/y4mGdMm9tDR0XUp6gWIhK9-tTLWbCCaGiACmEW3ZFIKo4LAsn5868sfjVOPjwM7--OMO9gZj79uIwEMgpZJK1xn5_E6d9xUCT8fAwKQbrPs3pc39ZFkhfQvUWr-c4sy5ASDo8N6xZOi_lImsymYDppAhFDtADA1Q1gGRVfjoMHgzmyM9Gimi06_C5VpkvngO7aZQVEQYjqE3VDzMdXqxfI9AlTXyH0rrKn9JM0g737B5sE?encodeFailures=1&width=352&height=144)
 
 * `Addium Hoe`
 
 
-![](https://dub01pap001files.storage.live.com/y4mR2DCtmepeV9t1nNhf9HIJ3HpQr6pVNcYqA-xAdgfAIF-2bRtDigZLvZV71AK-ib2JMv0bXraE-9-k1B3BEU_Ow5rYDaUIN7WDKGU234Ee89T7GgQys7Ax_Rnv9D03FRBlqW2gbMAGUEW4ziVcCpRi1ucRArqMFh7qhRfplMx5j64fDjMTOdXdZu_IkhsRQb6WUYuqTj4_EaKU9XPmlgSneRYZtdVe8KtzVQiw0aFlxQ?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 45](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/9e03c76a-c775-40cb-8806-7e2123397c44)
+
 
 ***
 ## Cosmetics:
@@ -115,19 +145,22 @@ Extra information:
 * `Addium Helmet`
 
 
-![](https://dub01pap001files.storage.live.com/y4m4B6fIm_VBsE28i4YNADrOo2wO3U6tbmtKedeKrr8ejJdX5hfuLVHrtnFRhE-li_ZEQgftNvWUqt6bWNY0WBCcanhTzj6aNAHe9A0y65wDJUNJvE5xEmNRpCBPcADFgTiOZvv6RXg027LJwqZhG5BYbWDN1ukGl4ab6FHtmiOgQjNJjqvq_b-Od3HXHWNs-qGZbLCypOYFN6k1WMisuND3VFtNYuxNOXxt1Zw1k3K6gY?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 13 38](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/9327e6b3-921e-492b-88f2-2329824e2219)
+
 
 * `Addium Chestplate`
 
 
-![](https://dub01pap001files.storage.live.com/y4mRsET6-XY-JTd5ie4tanBsvFv2CRcFpuwXmK1Zxz-479GHX70fFuSpI82CFuqYVPos-gfu3tVIhLF4WnK39nHSuFqnGKAFaqzL-f6H_3HpqNC-MGdFzZt5eNIw7ixTkLaM0TLQof5qHAeahr_buWHbFegTwNZJLl_3XCqcGDbTw2afqM_qj9dnEdFPaqGznfHUZrIbU0qi1yURIjGvBye1zkdaEbyNfeOe67ZBjzAjls?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 14](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/e3415ec6-7059-4f96-93fb-7e8dda5f5a16)
+
 
 * `Addium Leggings`
 
 
-![](https://dub01pap001files.storage.live.com/y4mnYuMSDBtRmhRsY64OTMNNWzHaXv9rjkbQArfiaIuXMvbW8VUXIDaXTKPBCX6pnpyVo6EfWasHqc45jTUELByc_XbfDjd17A4GFO-G_X1ccI-l_mdUoQivHTGv92FbjcpIgW2pusea0_gSvs-xdE3yLFtMBwmo6e8VOR5snx_FPuzqTD4NtOynD3UnYefSnxfekgC1DJw6jRqWBzR_Yg_QVC5YsdpdUb1IQFQT9XTOgk?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 20](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/215a30ec-b387-4b75-b7ae-5e9dda834c68)
+
 
 * `Addium Boots`
 
 
-![](https://dub01pap001files.storage.live.com/y4mlxQJzNij9TpLe5qF94uDsy-LkVaCMl7vZa26i-VoiVr4wwhO-WpBPpvz2N6dvSFSctg_QrwCMbGzk-OVZVOFAW0C1A2iLIWE3BlVQhUa3IEooANw2S21bQmqrp0JY5WutVfsdXAWuuaqfr6zqs8pH3cMVP_QgLD3V4kulhUH_dOcMve5Zqh_TZj624eEZVjqsGomoSk9s_DSD1TUwQwlz_tnlah-97LHCx1vdWlveTU?encodeFailures=1&width=352&height=144)
+![2024-05-31_12 14 10](https://github.com/Addi3/AtlasElite-1.20.4/assets/122154427/3e629696-83d5-4165-99a3-7e880a84e314)
