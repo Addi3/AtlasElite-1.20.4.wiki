@@ -7,3 +7,4 @@
 * Add cool items; 
 * Make addium glass so you can see through water?
 * Add plated addium: looks like iron, made with smithing table. Addium ingot + Iron block.
+* REMAKE FOR 1.21
